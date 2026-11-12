@@ -118,4 +118,4 @@ The file is `RuachStudio-2.0.7-core-x86_64.AppImage` on [the release page](https
 
 To m-a-p for YuE2 and its Standard decoder, which ours grow from; to ServeurpersoCom for yue2.cpp and ggml-org for ggml 0.29; to Fish Audio for Drama 3 (Built with Fish Audio) and to the authors of audio.cpp; to lang-uk for ukrainian-word-stress and to ULIF for «Словники України»; to anime-song for SheetSage2-Refined; and to everyone who opens an issue or a pull request.
 
-Questions and findings are welcome in [Discussions](https://github.com/igrbible/Ruach_Studio/discussions) and [Issues](https://github.com/igrbible/Ruach_Studio/issues).
+Questions and findings about this release are welcome in [its announcement](https://github.com/igrbible/Ruach_Studio/discussions/7), in [Discussions](https://github.com/igrbible/Ruach_Studio/discussions) and in [Issues](https://github.com/igrbible/Ruach_Studio/issues).
