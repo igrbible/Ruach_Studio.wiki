@@ -1,0 +1,17 @@
+# Ruach Studio Wiki
+
+Ruach Studio is the YuE2 Studio: songs from words, on your own machine, with a room for the spoken word beside them. This Wiki holds the full articles about each release and short guides for settling into the Studio. The Studio's own guide (F1) stays the reference for every button.
+
+- The Studio: [github.com/igrbible/Ruach_Studio](https://github.com/igrbible/Ruach_Studio)
+- The visiting card: [ruachstudio.art](https://ruachstudio.art)
+- Releases: [all releases](https://github.com/igrbible/Ruach_Studio/releases) · [CHANGELOG](https://github.com/igrbible/Ruach_Studio/blob/main/CHANGELOG.md)
+- Talk to us: [Discussions](https://github.com/igrbible/Ruach_Studio/discussions) · [Issues](https://github.com/igrbible/Ruach_Studio/issues)
+
+## Release articles
+
+- [Ruach Studio 2.0.7: our own decoders, the Narrator and eight rooms](Ruach-Studio-2.0.7) · 11 November 2026
+
+## Mini-guides
+
+- [Switching decoders](Switching-decoders): RS x3 v1, v2 and Standard, for a new song and for a take you already made.
+- [Reading a book with the Narrator](Reading-a-book-with-the-Narrator): `[split]`, part names, one voice through the book, fixing part by part.
