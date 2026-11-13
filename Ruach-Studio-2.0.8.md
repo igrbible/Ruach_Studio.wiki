@@ -156,4 +156,4 @@ Everything the Studio stands on is in README's «Standing On» and in the Engine
 
 Everything the YuE2 community has made is gathered in [Awesome YUE2](https://github.com/igrbible/Awesome-YUE2), our curated list, and why we build a Studio of our own is told in [Why our own Studio, not a ComfyUI plugin bundle](Why-our-own-Studio-not-a-ComfyUI-plugin-bundle).
 
-Every change, entry by entry: [CHANGELOG](https://github.com/igrbible/Ruach_Studio/blob/main/CHANGELOG.md) and `heresy/docs/HERESY.md`. Questions and findings about this release are welcome in [Discussions](https://github.com/igrbible/Ruach_Studio/discussions) and in [Issues](https://github.com/igrbible/Ruach_Studio/issues).
+Every change, entry by entry: [CHANGELOG](https://github.com/igrbible/Ruach_Studio/blob/main/CHANGELOG.md) and `heresy/docs/HERESY.md`. Questions and findings about this release are welcome in [its announcement](https://github.com/igrbible/Ruach_Studio/discussions/8), in [Discussions](https://github.com/igrbible/Ruach_Studio/discussions) and in [Issues](https://github.com/igrbible/Ruach_Studio/issues).
