@@ -2,6 +2,7 @@
 
 **Release articles**
 
+- [2.0.8](Ruach-Studio-2.0.8)
 - [2.0.7](Ruach-Studio-2.0.7)
 
 **Articles**

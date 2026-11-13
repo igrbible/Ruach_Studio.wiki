@@ -9,6 +9,7 @@ Ruach Studio is the YuE2 Studio: songs from words, on your own machine, with a r
 
 ## Release articles
 
+- [Ruach Studio 2.0.8: the all-in-one release](Ruach-Studio-2.0.8) · 13 November 2026
 - [Ruach Studio 2.0.7: our own decoders, the Narrator and eight rooms](Ruach-Studio-2.0.7) · 11 November 2026
 
 ## Articles
