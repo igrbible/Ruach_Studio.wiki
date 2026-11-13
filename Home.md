@@ -11,6 +11,10 @@ Ruach Studio is the YuE2 Studio: songs from words, on your own machine, with a r
 
 - [Ruach Studio 2.0.7: our own decoders, the Narrator and eight rooms](Ruach-Studio-2.0.7) · 11 November 2026
 
+## Articles
+
+- [Why our own Studio, not a ComfyUI plugin bundle](Why-our-own-Studio-not-a-ComfyUI-plugin-bundle) · 13 November 2026 · [по-русски](Why-our-own-Studio-not-a-ComfyUI-plugin-bundle-ru) · with a farewell letter to the ComfyUI community
+
 ## Mini-guides
 
 - [Switching decoders](Switching-decoders): RS x3 v1, v2 and Standard, for a new song and for a take you already made.

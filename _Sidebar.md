@@ -4,6 +4,10 @@
 
 - [2.0.7](Ruach-Studio-2.0.7)
 
+**Articles**
+
+- [Why our own Studio, not ComfyUI](Why-our-own-Studio-not-a-ComfyUI-plugin-bundle) · [RU](Why-our-own-Studio-not-a-ComfyUI-plugin-bundle-ru)
+
 **Mini-guides**
 
 - [Switching decoders](Switching-decoders)
