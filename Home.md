@@ -14,6 +14,7 @@ Ruach Studio is the YuE2 Studio: songs from words, on your own machine, with a r
 
 ## Articles
 
+- [Negative prompting, or how not to prompt in YuE2](Negative-prompting-or-how-not-to-prompt-in-YuE2) · 18 November 2026 · [по-русски](Negative-prompting-or-how-not-to-prompt-in-YuE2-ru) · a blind probe of 75 takes, and how to prompt instead
 - [Why our own Studio, not a ComfyUI plugin bundle](Why-our-own-Studio-not-a-ComfyUI-plugin-bundle) · 13 November 2026 · [по-русски](Why-our-own-Studio-not-a-ComfyUI-plugin-bundle-ru) · with a farewell letter to the ComfyUI community
 
 ## Mini-guides

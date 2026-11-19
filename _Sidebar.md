@@ -7,6 +7,7 @@
 
 **Articles**
 
+- [Negative prompting, or how not to prompt](Negative-prompting-or-how-not-to-prompt-in-YuE2) · [RU](Negative-prompting-or-how-not-to-prompt-in-YuE2-ru)
 - [Why our own Studio, not ComfyUI](Why-our-own-Studio-not-a-ComfyUI-plugin-bundle) · [RU](Why-our-own-Studio-not-a-ComfyUI-plugin-bundle-ru)
 
 **Mini-guides**
