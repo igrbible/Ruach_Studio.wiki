@@ -9,6 +9,7 @@ Ruach Studio is the YuE2 Studio: songs from words, on your own machine, with a r
 
 ## Release articles
 
+- [Ruach Studio 2.1.0-rc1: the Section editor, the Narrator in three columns, versions everywhere](Ruach-Studio-2.1.0-rc1) · 21 November 2026 · a release candidate
 - [Ruach Studio 2.0.9: on Windows and on a Mac, and your voice over your own backing](Ruach-Studio-2.0.9) · 19 November 2026
 - [Ruach Studio 2.0.8: the all-in-one release](Ruach-Studio-2.0.8) · 13 November 2026
 - [Ruach Studio 2.0.7: our own decoders, the Narrator and eight rooms](Ruach-Studio-2.0.7) · 11 November 2026
