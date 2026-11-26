@@ -5,10 +5,11 @@ Ruach Studio is the YuE2 Studio: songs from words, on your own machine, with a r
 - The Studio: [github.com/igrbible/Ruach_Studio](https://github.com/igrbible/Ruach_Studio)
 - The visiting card: [ruachstudio.art](https://ruachstudio.art)
 - Releases: [all releases](https://github.com/igrbible/Ruach_Studio/releases) · [CHANGELOG](https://github.com/igrbible/Ruach_Studio/blob/main/CHANGELOG.md)
-- Talk to us: [Discussions](https://github.com/igrbible/Ruach_Studio/discussions) · [Issues](https://github.com/igrbible/Ruach_Studio/issues)
+- Questions and bug reports: [Issues](https://github.com/igrbible/Ruach_Studio/issues) · News: [Discussions](https://github.com/igrbible/Ruach_Studio/discussions)
 
 ## Release articles
 
+- [Ruach Studio 2.1.0-rc3: Windows, natively, from any folder](Ruach-Studio-2.1.0-rc3) · 26 November 2026 · a release candidate
 - [Ruach Studio 2.1.0-rc2: the whole of YuE2 in the install, a voice for each paragraph, comping in the DAW](Ruach-Studio-2.1.0-rc2) · 24 November 2026 · a release candidate
 - [Ruach Studio 2.1.0-rc1: the Section editor, the Narrator in three columns, versions everywhere](Ruach-Studio-2.1.0-rc1) · 21 November 2026 · a release candidate
 - [Ruach Studio 2.0.9: on Windows and on a Mac, and your voice over your own backing](Ruach-Studio-2.0.9) · 19 November 2026
@@ -22,5 +23,6 @@ Ruach Studio is the YuE2 Studio: songs from words, on your own machine, with a r
 
 ## Mini-guides
 
+- [Playing a stem through an amp](Playing-a-stem-through-an-amp): the Refiner's Amp (NAM) step, the ten captures that come with the Studio, and your own `.nam`. *The tip of the week.*
 - [Switching decoders](Switching-decoders): RS x3 v1, v2 and Standard, for a new song and for a take you already made.
 - [Reading a book with the Narrator](Reading-a-book-with-the-Narrator): `[split]`, part names, one voice through the book, fixing part by part.

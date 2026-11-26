@@ -2,6 +2,7 @@
 
 **Release articles**
 
+- [2.1.0-rc3](Ruach-Studio-2.1.0-rc3)
 - [2.1.0-rc2](Ruach-Studio-2.1.0-rc2)
 - [2.1.0-rc1](Ruach-Studio-2.1.0-rc1)
 - [2.0.9](Ruach-Studio-2.0.9)
@@ -15,6 +16,7 @@
 
 **Mini-guides**
 
+- [Playing a stem through an amp](Playing-a-stem-through-an-amp)
 - [Switching decoders](Switching-decoders)
 - [Reading a book with the Narrator](Reading-a-book-with-the-Narrator)
 
@@ -23,3 +25,4 @@
 - [The Studio](https://github.com/igrbible/Ruach_Studio)
 - [The visiting card](https://ruachstudio.art)
 - [Discussions](https://github.com/igrbible/Ruach_Studio/discussions)
+- [Issues](https://github.com/igrbible/Ruach_Studio/issues)
