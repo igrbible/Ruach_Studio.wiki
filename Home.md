@@ -23,6 +23,7 @@ Ruach Studio is the YuE2 Studio: songs from words, on your own machine, with a r
 
 ## Mini-guides
 
+- [One instrument from your own score](One-instrument-from-your-own-score) · [по-русски](One-instrument-from-your-own-score-ru): a MIDI file or a WAV of the drums or a bass played as one instrument by a kit or a bass you choose, through the DAW's MIDI lanes and the MIDI orchestra.
 - [Playing a stem through an amp](Playing-a-stem-through-an-amp): the Refiner's Amp (NAM) step, the ten captures that come with the Studio, and your own `.nam`. *The tip of the week.*
 - [Switching decoders](Switching-decoders): RS x3 v1, v2 and Standard, for a new song and for a take you already made.
 - [Reading a book with the Narrator](Reading-a-book-with-the-Narrator): `[split]`, part names, one voice through the book, fixing part by part.

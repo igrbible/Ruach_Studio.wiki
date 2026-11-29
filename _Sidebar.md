@@ -16,6 +16,7 @@
 
 **Mini-guides**
 
+- [One instrument from your own score](One-instrument-from-your-own-score) · [RU](One-instrument-from-your-own-score-ru)
 - [Playing a stem through an amp](Playing-a-stem-through-an-amp)
 - [Switching decoders](Switching-decoders)
 - [Reading a book with the Narrator](Reading-a-book-with-the-Narrator)
