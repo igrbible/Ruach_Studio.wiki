@@ -9,6 +9,7 @@ Ruach Studio is the YuE2 Studio: songs from words, on your own machine, with a r
 
 ## Release articles
 
+- [Ruach Studio 2.2.1: an equalized version of every take, designed words on the film](Ruach-Studio-2.2.1) · 20 December 2026 · the latest release, with a short line on 2.1.0 to 2.2.0
 - [Ruach Studio 2.1.0-rc3: Windows, natively, from any folder](Ruach-Studio-2.1.0-rc3) · 26 November 2026 · a release candidate
 - [Ruach Studio 2.1.0-rc2: the whole of YuE2 in the install, a voice for each paragraph, comping in the DAW](Ruach-Studio-2.1.0-rc2) · 24 November 2026 · a release candidate
 - [Ruach Studio 2.1.0-rc1: the Section editor, the Narrator in three columns, versions everywhere](Ruach-Studio-2.1.0-rc1) · 21 November 2026 · a release candidate
