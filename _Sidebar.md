@@ -2,6 +2,7 @@
 
 **Release articles**
 
+- [2.2.2](Ruach-Studio-2.2.2)
 - [2.2.1](Ruach-Studio-2.2.1)
 - [2.1.0-rc3](Ruach-Studio-2.1.0-rc3)
 - [2.1.0-rc2](Ruach-Studio-2.1.0-rc2)
